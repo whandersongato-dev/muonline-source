@@ -1,0 +1,29 @@
+==================================================================
+ QeffectsGL initialized at Fri Dec 05 16:49:17 2025
+==================================================================
+
+Settings: I:\Main-master\Mu Server Vietnam\Source Pegasus 5.2\Source\6.Main_UP52_Full\Bin\QeffectsGL.ini
+Module: Main.exe
+Loading "C:\WINDOWS\system32\opengl32.dll": success
+Loading functions: success
+Using 16x FSAA
+Using extension: GL_ARB_multitexture (4 TMU)
+Using extension: GL_ARB_texture_rectangle
+Using extension: GL_ARB_depth_texture
+Using extension: GL_EXT_texture_edge_clamp
+Using extension: GL_EXT_texture_filter_anisotropic (max 16)
+Using extension: GL_NV_multisample_filter_hint
+Using extension: GL_ARB_framebuffer_object
+Using extension: GL_ARB_shader_objects
+Using extension: GL_ARB_shading_language_100
+Using extension: GL_ARB_vertex_shader
+Using extension: GL_ARB_fragment_shader
+InitializeGL
+Checking hardware caps:
+Bloom effect: DISABLED
+SSAO effect: DISABLED
+Color correction: YES
+Emboss: YES
+DOF effect: DISABLED
+Vignette: YES
+InitializeTextures

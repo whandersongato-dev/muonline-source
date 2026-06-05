@@ -1,0 +1,20 @@
+﻿  stdafx.cpp
+  UIMapName.cpp
+  TooltipBuff.cpp
+  MemScript.cpp
+  GetMainInfo.cpp
+  DynamicEffect.cpp
+  CustomWIngEffect.cpp
+  CustomWing.cpp
+  CustomPet.cpp
+  CustomMonster.cpp
+  CustomMessage.cpp
+  CustomJewel.cpp
+  CustomItemPosition.cpp
+  CustomItem.cpp
+  CustomGloves.cpp
+  CustomCrossBow.cpp
+  CustomCloak.cpp
+  CCRC32.Cpp
+  Generating Code...
+  GetMainInfo.vcxproj -> E:\MuOnline\Main5.2-main\Server+Cliente+Source 5.2\GetMainInfo\Debug\GetMainInfo.exe

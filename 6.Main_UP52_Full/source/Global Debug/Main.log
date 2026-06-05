@@ -1,0 +1,16 @@
+﻿  WSclient.cpp
+  ZzzLodTerrain.cpp
+  ZzzOpenglUtil.cpp
+  ZzzScene.cpp
+I:\Main-master\Mu Server Vietnam\Source Pegasus 5.2\Source\6.Main_UP52_Full\source\WSclient.cpp(10011,48): warning C4474: 'printf': excesso de argumentos transmitidos para cadeia de caracteres de formato
+  (compilando o arquivo fonte '/source/WSclient.cpp')
+      I:\Main-master\Mu Server Vietnam\Source Pegasus 5.2\Source\6.Main_UP52_Full\source\WSclient.cpp(10011,48):
+      espaços reservados e seus parâmetros esperam 0 argumentos variadic, mas 2 foram fornecidos
+  
+I:\Main-master\Mu Server Vietnam\Source Pegasus 5.2\Source\6.Main_UP52_Full\source\WSclient.cpp(10014,47): warning C4474: 'printf': excesso de argumentos transmitidos para cadeia de caracteres de formato
+  (compilando o arquivo fonte '/source/WSclient.cpp')
+      I:\Main-master\Mu Server Vietnam\Source Pegasus 5.2\Source\6.Main_UP52_Full\source\WSclient.cpp(10014,47):
+      espaços reservados e seus parâmetros esperam 0 argumentos variadic, mas 2 foram fornecidos
+  
+     Criando biblioteca I:\Main-master\Mu Server Vietnam\Source Pegasus 5.2\Source\6.Main_UP52_Full\Bin\Main.lib e objeto I:\Main-master\Mu Server Vietnam\Source Pegasus 5.2\Source\6.Main_UP52_Full\Bin\Main.exp
+  Main.vcxproj -> I:\Main-master\Mu Server Vietnam\Source Pegasus 5.2\Source\6.Main_UP52_Full\Bin\Main.exe

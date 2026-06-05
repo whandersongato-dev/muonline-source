@@ -1,0 +1,35 @@
+﻿C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(524,5): warning MSB8004: o diretório Output não termina com uma barra à direita. Essa instância de compilação adicionará a barra conforme necessário para permitir a avaliação adequada do Diretório Output.
+  stdafx.cpp
+  CCRC32.Cpp
+  CustomBuyVip.cpp
+  CustomCloak.cpp
+  CustomCrossBow.cpp
+  CustomGloves.cpp
+  CustomItem.cpp
+  CustomItemPosition.cpp
+  CustomJewel.cpp
+  CustomLucChien.cpp
+  CustomMessage.cpp
+  CustomMonster.cpp
+  CustomMonsterGlow.cpp
+  CustomNpcName.cpp
+  CustomPet.cpp
+  CustomPetEffect.cpp
+  CustomRingPen.cpp
+  CustomWIngEffect.cpp
+  CustomWing.cpp
+  DynamicEffect.cpp
+  GetMainInfo.cpp
+  Compilando...
+  ItemStack.cpp
+  ItemToolTip.cpp
+  MemScript.cpp
+  MonsterEffect.cpp
+  TooltipBuff.cpp
+  UIMapName.cpp
+  pugixml.cpp
+  Gerando código
+  Previous IPDB and IOBJ mismatch, fall back to full compilation.
+  All 708 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  Finalizada a geração de código
+  GetMainInfo.vcxproj -> I:\Main-master\Mu Server Vietnam\Source Pegasus 5.2\GETMAIN\GetMainInfo.exe

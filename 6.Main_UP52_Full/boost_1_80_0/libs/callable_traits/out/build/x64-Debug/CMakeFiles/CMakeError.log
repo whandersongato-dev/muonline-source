@@ -1,0 +1,20 @@
+Performing C++ SOURCE FILE Test boost_callable_traits_HAS_QUNUSED_ARGUMENTS failed with the following output:
+Change Dir: E:/Pegasus52/Server+Cliente+Source 5.2.0/Source-Cliente/boost_1_80_0/libs/callable_traits/out/build/x64-Debug/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:/Program Files (x86)/Microsoft Visual Studio/2019/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/Ninja/ninja.exe cmTC_fa949 && [1/2] Building CXX object CMakeFiles\cmTC_fa949.dir\src.cxx.obj
+cl : Command line warning D9002 : ignoring unknown option '-Qunused-arguments'
+[2/2] Linking CXX executable cmTC_fa949.exe
+
+
+Source file was:
+int main() { return 0; }
+Performing C++ SOURCE FILE Test boost_callable_traits_HAS_FGNU_TM failed with the following output:
+Change Dir: E:/Pegasus52/Server+Cliente+Source 5.2.0/Source-Cliente/boost_1_80_0/libs/callable_traits/out/build/x64-Debug/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:/Program Files (x86)/Microsoft Visual Studio/2019/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/Ninja/ninja.exe cmTC_5e541 && [1/2] Building CXX object CMakeFiles\cmTC_5e541.dir\src.cxx.obj
+cl : Command line warning D9002 : ignoring unknown option '-fgnu-tm'
+[2/2] Linking CXX executable cmTC_5e541.exe
+
+
+Source file was:
+int main() { return 0; }

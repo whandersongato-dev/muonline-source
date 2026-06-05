@@ -1,0 +1,51 @@
+﻿C:\Program Files (x86)\MSBuild\Microsoft.Cpp\v4.0\Microsoft.CppBuild.targets(299,5): warning MSB8004: Output Directory does not end with a trailing slash.  This build instance will add the slash as it is required to allow proper evaluation of the Output Directory.
+  stdafx.cpp
+  Warehouse.cpp
+  Util.cpp
+  SocketManager.cpp
+  ServerManager.cpp
+  ServerDisplayer.cpp
+  ReiDoMU.cpp
+  Queue.cpp
+  QuestWorld.cpp
+  Quest.cpp
+  QueryManager.cpp
+  Protect.cpp
+  PersonalShop.cpp
+  PentagramSystem.cpp
+  PcPoint.cpp
+  PartyMatching.cpp
+  NpcTalk.cpp
+  MuunSystem.cpp
+  MuRummy.cpp
+  MiniDump.cpp
+  MemScript.cpp
+  Generating Code...
+  Compiling...
+  MasterSkillTree.cpp
+  LuckyItem.cpp
+  LuckyCoin.cpp
+  Log.cpp
+  Helper.cpp
+  GuildMatching.cpp
+  GuildManager.cpp
+  GensSystem.cpp
+  EventInventory.cpp
+  ESProtocol.cpp
+  DataServerProtocol.cpp
+e:\pegasus52\source\dataserver_up15\dataserver\dataserverprotocol.cpp(864): error C2196: case value '33' already used
+e:\pegasus52\source\dataserver_up15\dataserver\dataserverprotocol.cpp(867): error C2196: case value '34' already used
+  DataServer.cpp
+  CSProtocol.cpp
+  CriticalSection.cpp
+  CommandManager.cpp
+  CharacterManager.cpp
+  CastleDBSet.cpp
+  CashShop.cpp
+e:\pegasus52\source\dataserver_up15\dataserver\cashshop.cpp(544): warning C4146: unary minus operator applied to unsigned type, result still unsigned
+  BadSyntax.cpp
+  ArcaBattle.cpp
+  Generating Code...
+  Compiling...
+  AllowableIpList.cpp
+  Generating Code...
