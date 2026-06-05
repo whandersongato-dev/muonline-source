@@ -1,0 +1,20 @@
+﻿  stdafx.cpp
+  Util.cpp
+  SocketManagerUdp.cpp
+  SocketManager.cpp
+  ServerManager.cpp
+  ServerDisplayer.cpp
+  Queue.cpp
+  QueryManager.cpp
+  Protect.cpp
+  MiniDump.cpp
+  MemScript.cpp
+  Log.cpp
+  JoinServerProtocol.cpp
+  JoinServer.cpp
+  CriticalSection.cpp
+  AllowableIpList.cpp
+  AccountManager.cpp
+  MD5.cpp
+e:\pegasus52\source\util\md5.cpp(335): error C3861: '_wassert': identifier not found
+  Generating Code...

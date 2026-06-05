@@ -1,0 +1,492 @@
+﻿  stdafx.cpp
+  Warehouse.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  Viewport.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  Util.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  User.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  UnionInfo.cpp
+  Union.cpp
+  Trade.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  TeleportMarlon.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  SummonScroll.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  StatsAdvance.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  SocketManagerUdp.cpp
+  SocketManager.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  SocketItemType.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  SocketItemOption.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  SkillManager.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  SkillHitBox.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  Skill.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  ShopManager.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  Shop.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  SetItemType.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  Generating Code...
+  Compiling...
+  SetItemOption.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  ServerInfo.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  ServerDisplayer.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  SerialCheck.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  ScheduleManager.cpp
+  RuudTokenSellTemplate.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  RewardSystem.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  RespawnLocation.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  ResetTable.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  ReiDoMu.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  Reconnect.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  RandomManager.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  RaklionUtil.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  RaklionSelupan.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  RaklionObjInfo.cpp
+  RaklionBattleUserMng.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  RaklionBattleUser.cpp
+  RaklionBattleOfSelupan.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  Raklion.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  QueueTimer.cpp
+  Generating Code...
+  Compiling...
+  Queue.cpp
+  QuestWorldReward.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  QuestWorldObjective.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  QuestWorld.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  QuestReward.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  QuestObjective.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  Quest.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  Protocol.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  Protect.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  PersonalShop.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  PentagramSystem.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  PcPoint.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  Path.cpp
+  PartyMatching.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  Party.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  PacketManager.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\packetmanager.h(9): fatal error C1083: Cannot open include file: '..\\..\\Util\\cryptopp\\cryptlib.h': No such file or directory
+  OfflineMode.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  ObjectManager.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  NpcTalk.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  Notice.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  Generating Code...
+  Compiling...
+  MuunSystem.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  MuRummy.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  MoveSummon.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  Move.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  MossMerchant.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  MonsterSkillUnitInfo.cpp
+  MonsterSkillUnit.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  MonsterSkillManager.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  MonsterSkillInfo.cpp
+  MonsterSkillElementOption.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  MonsterSkillElementInfo.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  MonsterSkillElement.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  MonsterSetBase.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  MonsterManager.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  MonsterAIUtil.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  MonsterAIUnitInfo.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  MonsterAIUnit.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  MonsterAIState.cpp
+  MonsterAIRuleInfo.cpp
+  MonsterAIRule.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  Generating Code...
+  Compiling...
+  MonsterAIMovePathInfo.cpp
+  MonsterAIMovePath.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  MonsterAIGroupMember.cpp
+  MonsterAIGroup.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  MonsterAIElementInfo.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  MonsterAIElement.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  MonsterAIAutomataInfo.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  MonsterAIAutomata.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  MonsterAIAgro.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  MonsterAI.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  Monster.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  MiningSystem.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  MiniMap.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  MiniDump.cpp
+  Message.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  Mercenary.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  MemScript.cpp
+  MemoryAllocatorInfo.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  MemoryAllocator.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  MasterSkillTree.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  Generating Code...
+  Compiling...
+  MapServerManager.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  MapPath.cpp
+  MapManager.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  MapItem.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  Map.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  LuckyItem.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  LuckyCoin.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  Log.cpp
+  LifeStone.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  KanturuUtil.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  KanturuTowerOfRefinement.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  KanturuStateInfo.cpp
+  KanturuObjInfo.cpp
+  KanturuMonsterMng.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  KanturuMaya.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  KanturuEntranceNPC.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  KanturuBattleUserMng.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  KanturuBattleStanby.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  KanturuBattleOfNightmare.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  KanturuBattleOfMaya.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  Generating Code...
+  Compiling...
+  Kanturu.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  Kalima.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  JSProtocol.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  JewelOfHarmonyType.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  JewelOfHarmonyOption.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  JewelMix.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  ItemValueTrade.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  ItemValue.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  ItemStack.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  ItemOptionRate.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  ItemOption.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  ItemMove.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  ItemManager.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  ItemLevel.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  ItemDrop.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  ItemBagManager.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  ItemBagEx.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  ItemBag.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  Item.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  IpManager.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  Generating Code...
+  Compiling...
+  InventoryEquipment.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  InvasionManager.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  ImperialGuardian.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  IllusionTemple.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  Helper.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  HackSkillCheck.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  HackPacketCheck.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  HackCheck.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  GuildMatching.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  GuildClass.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  Guild.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  GuardianStatue.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  GensSystem.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  Gate.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  GameServer.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  GameMaster.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  GameMain.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  Fruit.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  FlyingDragons.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  FilterRaname.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  Generating Code...
+  Compiling...
+  Filter.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  ExperienceTable.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  EventTvT.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  EventStart.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  EventRussianRoulette.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  EventRunAndCatch.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  EventQuickly.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  EventPvP.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  EventKillAll.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  EventInventory.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  EventHideAndSeek.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  ESProtocol.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  EffectManager.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  Effect.cpp
+  Duel.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  DSProtocol.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  DropReward.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  DoubleGoer.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  DevilSquare.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  DefaultClassInfo.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  Generating Code...
+  Compiling...
+  DarkSpirit.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  CustomWingMix.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  CustomWing.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  CustomTop.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  CustomStore.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  CustomStartItem.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  CustomRankUser.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  CustomRanking.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  CustomQuiz.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  CustomQuest.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  CustomPKFree.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  CustomPick.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  CustomPet.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  CustomOnlineLottery.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  CustomNpcQuest.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  CustomNpcMove.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  CustomNpcCommand.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  CustomNpcCollector.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  CustomMove.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  CustomMonsterSkill.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  Generating Code...
+  Compiling...
+  CustomMonster.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  CustomMix.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  CustomJewel.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  CustomEventTime.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  CustomEventDrop.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  CustomDeathMessage.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  CustomCommandDescription.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  CustomCombo.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  CustomBuyVip.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  CustomAttack.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  CustomArena.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  CSProtocol.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  CrywolfUtil.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  CrywolfSync.cpp
+  CrywolfStatue.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  CrywolfStateTimeInfo.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  CrywolfObjInfo.cpp
+  CrywolfAltar.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  Crywolf.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  CriticalSection.cpp
+  Generating Code...
+  Compiling...
+  Connection.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  CommandManager.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  Command.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  ComboSkill.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  ChaosCastle.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  ChaosBox.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  CastleSiegeWeapon.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  CastleSiegeSync.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  CastleSiegeCrownSwitch.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  CastleSiegeCrown.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  CastleSiege.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  CastleDeep.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  CashShop.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  CannonTower.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  BotBuffer.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  BonusManager.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  BloodCastle.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  BattleSoccerManager.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  BattleSoccer.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  BattleGround.cpp
+  Generating Code...
+  Compiling...
+  Attack.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  ArcaBattle.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  380ItemType.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  380ItemOption.cpp
+e:\pegasus52\source\gameserver_up15\gameserver\gameserver\protocol.h(4): fatal error C1083: Cannot open include file: '..\\..\\Util\\mapm\\M_APM.h': No such file or directory
+  Math.cpp
+c1xx : fatal error C1083: Cannot open source file: '..\..\Util\Math.cpp': No such file or directory
+  CCRC32.Cpp
+c1xx : fatal error C1083: Cannot open source file: '..\..\Util\CCRC32.Cpp': No such file or directory
+  Generating Code...
